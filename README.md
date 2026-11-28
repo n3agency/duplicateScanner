@@ -127,4 +127,5 @@ default, running `./dupescan <directory>` performs a read-only scan and outputs 
 file sizes, file paths, and total reclaimable space. Once the report has been reviewed, optional cleanup flags can be used 
 
 to quarantine or remove redundant copies safely.
+Comment : You have right to copy anything from anywhere.
 
